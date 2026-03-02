@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxa Tech - UI That Attracts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .outline-text {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            color: transparent;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 25s linear infinite;
+        }
+
+        .glass-nav {
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .gradient-border {
+            position: relative;
+            background: #0a0a0a;
+            border-radius: 32px;
+        }
+
+        .gradient-border::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, #e12d2d, transparent, #e12d2d);
+            border-radius: 33px;
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        @media (max-width: 640px) {
+            .outline-text {
+                -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.2);
+            }
+        }
+    </style>
+</head>
+<body class="selection:bg-[#e12d2d]/30">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-6">
+        <div class="max-w-7xl mx-auto px-5 md:px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2 cursor-pointer">
+                <div class="bg-[#e12d2d] text-white w-7 h-7 md:w-8 md:h-8 rounded flex items-center justify-center font-bold text-base md:text-lg italic">G</div>
+                <span class="text-lg md:text-xl font-black tracking-tighter uppercase italic">GALAXA<span class="text-[#e12d2d]">TECH</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="#packages" class="hover:text-[#e12d2d] transition-colors">Pricing</a>
+                <a href="#process" class="hover:text-[#e12d2d] transition-colors">Process</a>
+                <button class="px-6 py-2.5 bg-[#e12d2d] text-white rounded font-black flex items-center gap-2 hover:bg-white hover:text-black transition-all text-[11px] italic">
+                    HIRE US <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+
+            <button id="mobile-toggle" class="md:hidden text-white">
+                <i class="fa-solid fa-bars-staggered text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 md:pt-48 pb-16 px-5 md:px-6 z-10 overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[#e12d2d]/10 blur-[120px] rounded-full -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:flex-1 text-center md:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#e12d2d]/20 bg-[#e12d2d]/5 mb-6">
+                    <span class="text-[9px] font-black uppercase tracking-widest text-[#e12d2d]">Service: UI/UX Redesign</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl lg:text-[100px] font-black leading-[0.85] uppercase tracking-tighter mb-6 italic">
+                    UI THAT <br />
+                    <span class="outline-text">ATTRACTS</span>
+                </h1>
+                <p class="text-slate-400 text-base md:text-lg mb-8 max-w-lg mx-auto md:mx-0 font-medium leading-relaxed">
+                    আপনার অ্যাপের ইন্টারফেসকে করুন গ্লোবাল স্ট্যান্ডার্ড। আমরা নিশ্চিত করি এমন ডিজাইন যা ইউজারদের মুগ্ধ করবে এবং ব্যবসার প্রবৃদ্ধি বাড়াবে।
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="#packages" class="px-8 py-4 bg-[#e12d2d] text-white font-black uppercase tracking-widest rounded flex items-center justify-center gap-3 hover:bg-white hover:text-black transition-all italic">
+                        VIEW PACKAGES <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="w-full md:flex-1 relative flex justify-center items-center">
+                <div class="relative w-full max-w-[400px]">
+                    <div class="bg-gradient-to-tr from-[#111] to-[#050505] border border-white/10 p-4 rounded-[40px] shadow-2xl rotate-3">
+                         <div class="bg-[#000] rounded-[30px] overflow-hidden border border-white/5 aspect-[9/19] flex flex-col p-6 items-center justify-center gap-4">
+                             <div class="w-12 h-1 bg-[#e12d2d] rounded-full"></div>
+                             <div class="w-full h-32 bg-white/5 rounded-2xl animate-pulse"></div>
+                             <div class="w-full h-8 bg-white/5 rounded-xl animate-pulse"></div>
+                             <div class="w-2/3 h-8 bg-white/5 rounded-xl animate-pulse"></div>
+                         </div>
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-white text-black p-4 rounded-2xl font-black italic text-2xl shadow-2xl -rotate-6">
+                        +45% <span class="text-[10px] block font-bold not-italic text-slate-500 uppercase">Retention</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ticker -->
+    <div class="w-full bg-[#e12d2d] py-3 overflow-hidden border-y border-white/10">
+        <div class="animate-marquee">
+            <div class="flex gap-12 items-center text-white font-black uppercase tracking-widest text-xs italic px-6">
+                <span>PREMIUM UI</span> <i class="fa-solid fa-star"></i> <span>USER CENTRIC UX</span> <i class="fa-solid fa-star"></i> <span>MODERN FIGMA FILES</span> <i class="fa-solid fa-star"></i> <span>CONVERSION DRIVEN</span> <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="flex gap-12 items-center text-white font-black uppercase tracking-widest text-xs italic px-6">
+                <span>PREMIUM UI</span> <i class="fa-solid fa-star"></i> <span>USER CENTRIC UX</span> <i class="fa-solid fa-star"></i> <span>MODERN FIGMA FILES</span> <i class="fa-solid fa-star"></i> <span>CONVERSION DRIVEN</span> <i class="fa-solid fa-star"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <section id="packages" class="py-24 px-5 md:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-black italic uppercase tracking-tighter mb-4">CHOOSE YOUR <span class="text-[#e12d2d]">PACKAGE</span></h2>
+                <p class="text-slate-500 font-bold uppercase tracking-[0.3em] text-[10px]">Scale your app interface with Galaxa Standards</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Mini Package -->
+                <div class="bg-[#0a0a0a] border border-white/5 rounded-[40px] p-8 md:p-10 flex flex-col hover:border-[#e12d2d]/50 transition-all group">
+                    <div class="mb-8">
+                        <span class="bg-white/5 text-white/50 px-4 py-1 rounded-full text-[9px] font-black uppercase tracking-widest">Small Start</span>
+                        <h3 class="text-2xl font-black italic uppercase mt-4 tracking-tighter">Mini Package</h3>
+                        <div class="text-3xl font-black text-[#e12d2d] mt-2 italic">9,999 BDT</div>
+                    </div>
+                    <div class="flex-grow space-y-4 mb-10">
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Up to 10 Key Screens</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Splash, Login, Home</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Clean & Modern Layout</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>1 Revision Round</span>
+                        </div>
+                    </div>
+                    <button class="w-full py-4 bg-white/5 border border-white/10 rounded-xl font-black uppercase text-[10px] tracking-widest italic group-hover:bg-[#e12d2d] group-hover:text-white transition-all">GET MINI</button>
+                </div>
+
+                <!-- Standard Package -->
+                <div class="gradient-border p-8 md:p-10 flex flex-col relative scale-105 z-10 shadow-2xl shadow-[#e12d2d]/10">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#e12d2d] text-white px-6 py-1 rounded-full text-[9px] font-black uppercase tracking-widest italic">MOST POPULAR</div>
+                    <div class="mb-8">
+                        <span class="text-[#e12d2d] text-[9px] font-black uppercase tracking-widest">Growth Phase</span>
+                        <h3 class="text-2xl font-black italic uppercase mt-4 tracking-tighter">Standard Pack</h3>
+                        <div class="text-3xl font-black text-white mt-2 italic">17,999 BDT</div>
+                    </div>
+                    <div class="flex-grow space-y-4 mb-10">
+                        <div class="flex items-center gap-3 text-xs font-bold text-white uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Up to 20 Screens</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-white uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Complete App Redesign</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-white uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Reusable Components</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-white uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>2 Revision Rounds</span>
+                        </div>
+                    </div>
+                    <button class="w-full py-4 bg-[#e12d2d] text-white rounded-xl font-black uppercase text-[10px] tracking-widest italic hover:bg-white hover:text-black transition-all">SELECT STANDARD</button>
+                </div>
+
+                <!-- Plus Package -->
+                <div class="bg-[#0a0a0a] border border-white/5 rounded-[40px] p-8 md:p-10 flex flex-col hover:border-[#e12d2d]/50 transition-all group">
+                    <div class="mb-8">
+                        <span class="bg-white/5 text-white/50 px-4 py-1 rounded-full text-[9px] font-black uppercase tracking-widest">Enterprise</span>
+                        <h3 class="text-2xl font-black italic uppercase mt-4 tracking-tighter text-white">Plus Package</h3>
+                        <div class="text-3xl font-black text-[#e12d2d] mt-2 italic">24,999 BDT</div>
+                    </div>
+                    <div class="flex-grow space-y-4 mb-10">
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Standard Pack + More</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Error & Empty States</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>Design System Library</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold text-slate-400 uppercase tracking-wide">
+                            <i class="fa-solid fa-check-circle text-[#e12d2d]"></i> <span>4 Revision Rounds</span>
+                        </div>
+                    </div>
+                    <button class="w-full py-4 bg-white/5 border border-white/10 rounded-xl font-black uppercase text-[10px] tracking-widest italic group-hover:bg-[#e12d2d] group-hover:text-white transition-all">CHOOSE PLUS</button>
+                </div>
+            </div>
+
+            <!-- Notes Card -->
+            <div class="mt-16 bg-[#0a0a0a] border border-white/5 rounded-3xl p-8 flex flex-col md:flex-row gap-8 items-center justify-between">
+                <div class="flex items-start gap-5">
+                    <div class="p-4 bg-[#e12d2d]/10 rounded-2xl">
+                        <i class="fa-solid fa-circle-exclamation text-[#e12d2d] text-2xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-black uppercase italic tracking-tighter">Essential Notes</h4>
+                        <p class="text-slate-500 text-xs font-bold uppercase mt-1">Pricing for UI redesign only • No code changes</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full md:w-auto">
+                    <div class="bg-white/5 px-6 py-4 rounded-xl border border-white/5">
+                        <span class="block text-[8px] font-black text-slate-600 uppercase tracking-[0.2em] mb-1">Extra Screens</span>
+                        <span class="text-lg font-black italic">600 BDT <span class="text-[10px] not-italic text-slate-500">/Each</span></span>
+                    </div>
+                    <div class="bg-white/5 px-6 py-4 rounded-xl border border-white/5">
+                        <span class="block text-[8px] font-black text-slate-600 uppercase tracking-[0.2em] mb-1">Delivery Format</span>
+                        <span class="text-lg font-black italic uppercase">FIGMA <span class="text-[10px] not-italic text-slate-500">READY</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="py-20 bg-[#050505] border-y border-white/5 px-5 md:px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl md:text-6xl font-black italic uppercase tracking-tighter mb-8">GLOBAL <br /> <span class="text-[#e12d2d]">EXPERTISE,</span> <br /> LOCAL IMPACT.</h2>
+                <p class="text-slate-400 text-sm md:text-lg leading-relaxed font-medium mb-10">
+                    গ্যালাক্সা টেক-এর যাত্রা শুরু হয়েছে ২০২২ সালে, আন্তর্জাতিক বাজারে ডিজিটাল সলিউশন প্রদানের লক্ষ্য নিয়ে। সফলভাবে গ্লোবাল প্রজেক্ট সম্পন্ন করার পর, আমরা এখন কাজ করছি বাংলাদেশের লোকাল বিজনেসগুলোর জন্য।
+                </p>
+                <div class="flex gap-10">
+                    <div>
+                        <div class="text-3xl font-black italic text-white">2022</div>
+                        <div class="text-[9px] font-black text-slate-600 uppercase tracking-widest mt-1">Established</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-black italic text-[#e12d2d]">100%</div>
+                        <div class="text-[9px] font-black text-slate-600 uppercase tracking-widest mt-1">Figma Ready</div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="aspect-square bg-[#0a0a0a] border border-white/5 rounded-3xl flex flex-col items-center justify-center p-6 text-center hover:bg-[#e12d2d]/5 transition-all">
+                    <i class="fa-solid fa-mobile text-2xl text-[#e12d2d] mb-4"></i>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-slate-400 italic leading-tight">User Centered Designs</span>
+                </div>
+                <div class="aspect-square bg-[#0a0a0a] border border-white/5 rounded-3xl flex flex-col items-center justify-center p-6 text-center hover:bg-[#e12d2d]/5 transition-all">
+                    <i class="fa-solid fa-bolt text-2xl text-[#e12d2d] mb-4"></i>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-slate-400 italic leading-tight">Optimized Performance</span>
+                </div>
+                <div class="aspect-square bg-[#0a0a0a] border border-white/5 rounded-3xl flex flex-col items-center justify-center p-6 text-center hover:bg-[#e12d2d]/5 transition-all">
+                    <i class="fa-solid fa-layer-group text-2xl text-[#e12d2d] mb-4"></i>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-slate-400 italic leading-tight">Design System Focus</span>
+                </div>
+                <div class="aspect-square bg-[#e12d2d] rounded-3xl flex flex-col items-center justify-center p-6 text-center">
+                    <i class="fa-solid fa-crown text-2xl text-white mb-4"></i>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-white italic leading-tight">Premium Standards</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 px-5 md:px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10 border-t border-white/5 pt-16">
+            <div class="flex flex-col gap-4 items-center md:items-start">
+                <div class="flex items-center gap-2">
+                    <div class="bg-[#e12d2d] text-white w-6 h-6 rounded flex items-center justify-center font-bold text-xs italic">G</div>
+                    <span class="text-xl font-black tracking-tighter uppercase italic">GALAXATECH</span>
+                </div>
+                <p class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-700 italic">Designed for the future.</p>
+            </div>
+            <div class="flex gap-8 text-[9px] font-black uppercase tracking-widest text-slate-500 italic">
+                <span>LinkedIn</span> <span>Facebook</span> <span>Contact</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('glass-nav');
+                navbar.classList.remove('py-6');
+                navbar.classList.add('py-3');
+            } else {
+                navbar.classList.remove('glass-nav');
+                navbar.classList.add('py-6');
+                navbar.classList.remove('py-3');
+            }
+        });
+    </script>
+</body>
+</html>
